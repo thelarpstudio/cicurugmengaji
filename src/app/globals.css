@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-primary: #f8f6f1;
+  --bg-surface: #efece4;
+  --bg-elevated: #ffffff;
+  --text-primary: #181a18;
+  --text-secondary: #5c615b;
+  --text-muted: #7c817a;
+  --accent-primary: #1e3f35;
+  --accent-primary-hover: #152e27;
+  --accent-secondary: #b8863b;
+  --border-subtle: rgba(24, 26, 24, 0.1);
+  --border-strong: rgba(24, 26, 24, 0.2);
+}
+
+.dark {
+  --bg-primary: #101211;
+  --bg-surface: #191c1a;
+  --bg-elevated: #202422;
+  --text-primary: #eae7df;
+  --text-secondary: #a7aba4;
+  --text-muted: #7c817a;
+  --accent-primary: #4a8b74;
+  --accent-primary-hover: #5ca289;
+  --accent-secondary: #d4a359;
+  --border-subtle: rgba(234, 231, 223, 0.1);
+  --border-strong: rgba(234, 231, 223, 0.22);
+}
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-primary-hover: var(--accent-primary-hover);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-arabic: var(--font-amiri), "Traditional Arabic", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+/* Subtle paper grain overlay for tactile editorial magazine feel */
+.editorial-grain {
+  background-image: radial-gradient(rgba(24, 26, 24, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.dark .editorial-grain {
+  background-image: radial-gradient(rgba(234, 231, 223, 0.03) 1px, transparent 0);
+}
+
+/* Arabic typography tuning */
+.font-arabic-dalil {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  line-height: 2.2;
+  letter-spacing: 0.01em;
+}
+
+/* Hide scrollbars cleanly for horizontal topic pills */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes editorial-in {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pop-spring {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.24); }
+  75% { transform: scale(0.94); }
+  100% { transform: scale(1); }
+}
+
+.animate-editorial-in {
+  animation: editorial-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pop-spring {
+  animation: pop-spring 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Tactile button press feel on mobile & desktop */
+.tactile-press {
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.25s ease;
+}
+.tactile-press:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-editorial-in,
+  .animate-pop-spring,
+  .animate-pulse-soft {
+    animation: none !important;
+  }
+  .tactile-press:active {
+    transform: none;
+  }
+}
