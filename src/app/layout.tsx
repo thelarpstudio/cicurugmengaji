@@ -47,15 +47,15 @@ export const metadata: Metadata = {
     "Kajian Sunnah Sukabumi",
     "Media Dakwah Sunnah",
     "Tanya Jawab Islam",
-    "Wakaf Pondok Tahfiz Cicurug",
+    "Wakaf Umat Cicurug",
   ],
   openGraph: {
     type: "website",
     locale: "id_ID",
     siteName: "Cicurug Mengaji",
-    title: "Cicurug Mengaji — Media Dakwah Sunnah & Wakaf Pondok Tahfiz",
+    title: "Cicurug Mengaji — Media Dakwah Sunnah & Wakaf Umat",
     description:
-      "Belajar Islam sesuai dalil yang shahih dengan nyaman, dan ambil bagian dalam pembangunan Pondok Tahfiz 1.000 m² di Cicurug.",
+      "Belajar Islam sesuai dalil yang shahih dengan nyaman, ikuti jadwal kajian rutin, dan ambil bagian dalam gerakan wakaf umat di Cicurug.",
   },
 };
 
