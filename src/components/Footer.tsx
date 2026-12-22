@@ -127,8 +127,10 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-border-subtle pt-6 text-xs text-text-muted sm:flex-row sm:items-center">
           <p>
-            © 2026 Cicurug Mengaji. Bebas disebarluaskan
-            untuk dakwah dengan mencantumkan sumber.
+            © Copyright 2026, All Rights Reserved &nbsp;|&nbsp; Made with ❤️ By{" "}
+            <strong className="font-semibold text-text-primary">
+              Ibnu Zaki
+            </strong>
           </p>
           <p className="font-serif italic text-sm text-text-secondary">
             &ldquo;Sebaik-baik kalian adalah yang belajar Al-Qur&apos;an dan

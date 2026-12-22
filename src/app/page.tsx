@@ -36,11 +36,11 @@ export default function HomePage() {
           style={{ animationDelay: "90ms" }}
           className="animate-editorial-in mt-6 max-w-3xl font-serif text-4xl leading-[1.08] tracking-tight text-text-primary sm:text-6xl"
         >
-          Memahami Agama Sesuai Dalil,{" "}
+          Meniti Ilmu Sesuai Dalil,{" "}
           <span className="italic text-accent-primary">
-            Membangun Peradaban
+            Mengamalkan Sunnah
           </span>{" "}
-          dari Cicurug.
+          dengan Benar.
         </h1>
 
         <p
@@ -48,8 +48,8 @@ export default function HomePage() {
           className="animate-editorial-in mt-5 max-w-2xl text-base leading-relaxed text-text-secondary sm:text-lg"
         >
           Media dakwah Ahlus Sunnah wal Jama&apos;ah yang tenang dan nyaman
-          dibaca—menyajikan tanya-jawab fiqih, aqidah, adab harian, serta
-          gerakan wakaf pembangunan Pondok Tahfiz Al-Qur&apos;an di Sukabumi.
+          dibaca—menyajikan kajian ilmiah, tanya-jawab fiqih, aqidah, adab
+          harian, serta gerakan wakaf untuk kemaslahatan umat.
         </p>
       </section>
 
@@ -78,6 +78,24 @@ export default function HomePage() {
 
       {/* Pondok Tahfiz 1.000 m² & Kajian Overview */}
       <Reveal delayMs={80} className="mt-14">
+        <div className="mb-6 flex items-end justify-between border-b border-border-subtle pb-3">
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-accent-secondary">
+              Program Umat
+            </p>
+            <h2 className="mt-1 font-serif text-2xl text-text-primary sm:text-3xl">
+              Wakaf &amp; Majelis Ilmu
+            </h2>
+          </div>
+          <Link
+            href="/wakaf"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent-primary transition-colors hover:text-accent-primary-hover"
+          >
+            Selengkapnya
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        </div>
+
         <section className="grid gap-6 md:grid-cols-12">
         {/* Wakaf Pondok Card */}
         <div className="flex flex-col justify-between overflow-hidden rounded-3xl border border-border-strong bg-bg-surface md:col-span-7">

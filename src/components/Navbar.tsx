@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -50,22 +51,21 @@ export function Navbar() {
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
           {/* Brand Mark */}
           <Link href="/" className="group flex items-center gap-2.5">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-border-strong bg-bg-surface text-accent-primary transition-transform duration-300 group-hover:scale-105">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                className="h-4 w-4"
-                stroke="currentColor"
-                strokeWidth="1.75"
-              >
-                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
-              </svg>
+            <span className="relative h-10 w-10 overflow-hidden rounded-xl border border-accent-secondary/40 bg-black shadow-sm transition-transform duration-300 group-hover:scale-105">
+              <Image
+                src="/images/logo-cicurug-mengaji.png"
+                alt="Logo Cicurug Mengaji"
+                fill
+                sizes="40px"
+                className="object-cover"
+                priority
+              />
             </span>
             <div className="flex flex-col">
               <span className="font-serif text-xl leading-none tracking-tight text-text-primary">
                 Cicurug Mengaji
               </span>
-              <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-text-muted">
+              <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-text-muted">
                 Media Dakwah &amp; Wakaf
               </span>
             </div>

@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   Check,
   Copy,
+  Download,
   HeartHandshake,
   MessageCircle,
-  QrCode,
   ArrowRight,
 } from "lucide-react";
 import { WAKAF_STATS, formatRupiah } from "@/data/wakaf";
@@ -41,7 +42,7 @@ export function InlineWakafCard({
   const handleCopyRek = async () => {
     try {
       await navigator.clipboard.writeText(
-        WAKAF_STATS.accountNumber.replace(/\s+/g, "")
+        WAKAF_STATS.accountNumber.replace(/\D+/g, "")
       );
       setCopiedRek(true);
       setTimeout(() => setCopiedRek(false), 2000);
@@ -170,15 +171,25 @@ export function InlineWakafCard({
       ) : (
         <div className="animate-editorial-in mt-6 rounded-2xl border border-border-subtle bg-bg-elevated p-4 sm:p-5">
           <div className="grid gap-5 sm:grid-cols-12 sm:items-center">
-            {/* QRIS Preview Placeholder */}
-            <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-border-strong bg-bg-surface p-4 text-center sm:col-span-4">
-              <QrCode className="h-16 w-16 text-accent-primary" />
-              <span className="mt-2 text-xs font-semibold text-text-primary">
-                QRIS Yayasan
-              </span>
-              <span className="text-[11px] text-text-muted">
-                Scan via GoPay / OVO / DANA / M-Banking
-              </span>
+            {/* Official QRIS Yayasan */}
+            <div className="flex flex-col items-center justify-center rounded-2xl border border-border-subtle bg-white p-3 text-center sm:col-span-4">
+              <div className="relative aspect-[4/5] w-full max-w-[180px] overflow-hidden rounded-2xl">
+                <Image
+                  src="/images/qris-cicurug-mengaji.jpg"
+                  alt="QRIS Resmi Cicurug Mengaji"
+                  fill
+                  sizes="180px"
+                  className="scale-[1.03] object-cover"
+                />
+              </div>
+              <a
+                href="/images/qris-cicurug-mengaji.jpg"
+                download="QRIS-Cicurug-Mengaji.jpg"
+                className="tactile-press mt-2.5 inline-flex items-center gap-1.5 rounded-full border border-black/15 bg-[#F8F6F1] px-3 py-1 text-[11px] font-semibold text-[#181A18] hover:bg-[#EFECE4]"
+              >
+                <Download className="h-3 w-3" />
+                Simpan QRIS
+              </a>
             </div>
 
             {/* Transfer & WA Confirm */}

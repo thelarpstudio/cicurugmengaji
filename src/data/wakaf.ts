@@ -25,8 +25,8 @@ export const WAKAF_STATS = {
   collectedAmount: 148_500_000,
   muhsininCount: 214,
   bankName: "Bank Syariah Indonesia (BSI)",
-  accountNumber: "7123 4567 89",
-  accountHolder: "Yayasan Cicurug Mengaji",
+  accountNumber: "7136-3076-86",
+  accountHolder: "YAYASAN CAHAYA SUNNAH DARUT TAQWA",
   whatsappConfirm: "6281200000000",
 };
 

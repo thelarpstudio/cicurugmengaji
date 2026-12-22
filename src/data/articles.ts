@@ -1,8 +1,7 @@
 export type ArticleCategory =
   | "Fiqih Harian"
   | "Aqidah"
-  | "Adab & Keluarga"
-  | "Kabar Pondok";
+  | "Adab & Keluarga";
 
 export interface DalilItem {
   arab: string;
@@ -40,7 +39,6 @@ export const ARTICLE_CATEGORIES: ArticleCategory[] = [
   "Fiqih Harian",
   "Aqidah",
   "Adab & Keluarga",
-  "Kabar Pondok",
 ];
 
 export const ARTICLES: Article[] = [
@@ -118,55 +116,61 @@ export const ARTICLES: Article[] = [
     ],
   },
   {
-    slug: "alhamdulillah-tanah-wakaf-1000m-pondok-tahfiz-cicurug-terwujud",
-    title: "Alhamdulillah, Lahan Wakaf 1.000 m² untuk Pondok Tahfiz Cicurug Telah Terwujud",
-    seoTitle: "Progres Wakaf Pondok Tahfiz Cicurug: Lahan 1.000 m² Siap Dibangun",
+    slug: "keutamaan-birrul-walidain-dan-adab-kepada-orang-tua",
+    title: "Keutamaan Birrul Walidain dan Adab Berbicara Lembut kepada Orang Tua",
+    seoTitle: "Birrul Walidain: Keutamaan & Adab Berbakti kepada Orang Tua",
     excerpt:
-      "Berawal dari ikhtiar mencari 100 m², Allah karuniakan tanah seluas 1.000 m² di Cicurug. Kini saatnya melangkah ke fase pematangan lahan dan pembangunan.",
-    category: "Kabar Pondok",
-    author: "Pengurus Wakaf Cicurug Mengaji",
-    reviewer: "Dewan Pembina Yayasan",
+      "Berbakti kepada kedua orang tua adalah amalan yang paling dicintai Allah setelah shalat tepat waktu, sekaligus pintu terbesar menuju surga.",
+    category: "Adab & Keluarga",
+    author: "Tim Redaksi Cicurug Mengaji",
+    reviewer: "Ustadz Abu Khaira Sumarna B, S.H., M.A.",
     publishedAt: "15 Desember 2026",
-    readTimeMinutes: 3,
+    readTimeMinutes: 4,
     coverTone: "sand",
-    image: "/images/wakaf-lahan.jpg",
+    image: "/images/article-study.jpg",
     intisari: [
-      "Semula tim berikhtiar mencari lahan 100 m², namun atas izin Allah terwujud lahan seluas 1.000 m² di wilayah Cicurug, Sukabumi.",
-      "Lahan telah berstatus wakaf dan siap memasuki fase pematangan tanah, pemagaran, serta pembangunan ruang belajar tahfiz.",
-      "Setiap rupiah wakaf pembangunan akan menjadi amal jariyah yang terus mengalir selama ayat-ayat Al-Qur'an dibaca dan dihafalkan di sana.",
+      "Allah menggandengkan perintah beribadah hanya kepada-Nya dengan perintah berbuat baik kepada kedua orang tua (QS. Al-Isra': 23).",
+      "Mengucapkan kata 'ah' atau membentak orang tua ketika mereka lanjut usia termasuk dosa besar yang dilarang keras.",
+      "Berbakti tetap berlanjut meski orang tua telah wafat, yaitu dengan mendoakan mereka, memohonkan ampun, dan menyambung silaturahmi kerabatnya.",
     ],
     sections: [
       {
-        heading: "Dari Harapan 100 Meter Menjadi 1.000 Meter Persegi",
+        heading: "Kedudukan Berbakti kepada Orang Tua dalam Al-Qur'an",
         paragraphs: [
-          "Ketika pertama kali merintis niat mendirikan tempat belajar Al-Qur'an dan kajian sunnah yang representatif di Cicurug, kami hanya berani berharap mendapatkan lahan sekitar 100 meter persegi. Namun pertolongan Allah sering kali datang melampaui hitungan manusia.",
-          "Atas izin Allah dan dukungan para muhsinin, kini lahan seluas 1.000 m² telah hadir untuk umat. Luasnya lahan ini membuka peluang lebih besar: bukan sekadar ruang mengaji kecil, melainkan Pondok Tahfiz Al-Qur'an yang nyaman, asri, dan mampu menampung lebih banyak santri.",
+          "Dalam Islam, adab terhadap kedua orang tua menempati kedudukan tertinggi dalam muamalah sesama manusia. Allah Ta'ala berulang kali menegaskan kewajiban ini tepat setelah perintah mentauhidkan-Nya.",
+          "Allah Ta'ala berfirman dalam Surah Al-Isra' ayat 23 tentang batasan adab lisan dan sikap kepada keduanya:",
         ],
         dalil: {
-          arab: "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+          arab: "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
           terjemah:
-            "Sebaik-baik kalian adalah orang yang mempelajari Al-Qur'an dan mengajarkannya.",
-          sumber: "HR. Al-Bukhari no. 5027",
+            "Dan Tuhanmu telah memerintahkan supaya kamu jangan menyembah selain Dia dan hendaklah kamu berbuat baik kepada ibu bapakmu. Jika salah seorang di antara keduanya atau kedua-duanya sampai berumur lanjut dalam pemeliharaanmu, maka sekali-kali janganlah kamu mengatakan kepada keduanya perkataan 'ah' dan janganlah kamu membentak mereka, serta ucapkanlah kepada mereka perkataan yang mulia.",
+          sumber: "QS. Al-Isra': 23",
         },
       },
       {
-        heading: "Langkah Berikutnya: Membangun Rumah Para Penghafal Al-Qur'an",
+        heading: "Pintu Surga Paling Tengah bagi Seorang Anak",
         paragraphs: [
-          "Tanah sudah ada di depan mata, namun bangunan fisiknya belum berdiri. Saat ini kami mengajak kaum muslimin di mana pun berada untuk ikut menanam saham akhirat pada fase pematangan lahan, pondasi, hingga berdirinya ruang belajar dan asrama santri.",
+          "Kesempatan merawat orang tua di masa tua bukanlah beban, melainkan ladang pahala terbesar yang Allah bukakan. Rasulullah ﷺ mengingatkan kerugian besar bagi orang yang mendapati orang tuanya masih hidup namun tidak membuatnya masuk surga.",
         ],
+        dalil: {
+          arab: "رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ مَنْ أَدْرَكَ أَبَوَيْهِ عِنْدَ الْكِبَرِ أَحَدَهُمَا أَوْ كِلَيْهِمَا فَلَمْ يَدْخُلِ الْجَنَّةَ",
+          terjemah:
+            "Sungguh celaka, sungguh celaka, sungguh celaka orang yang mendapati kedua orang tuanya masih hidup di masa tua—salah satunya atau keduanya—lalu ia tidak masuk surga (karena tidak berbakti).",
+          sumber: "HR. Muslim no. 2551, dari Abu Hurairah radhiyallahu 'anhu",
+        },
       },
     ],
     kesimpulan:
-      "Tidak ada sedekah yang terlalu kecil di sisi Allah. Mari ambil bagian dalam pembangunan Pondok Tahfiz Cicurug Mengaji sesuai kemampuan terbaik kita.",
+      "Mulailah dari hal sederhana hari ini: rendahkan suara di hadapan keduanya, luangkan waktu mendengar cerita mereka, dan sisipkan doa ampunan untuk orang tua di setiap sujud.",
     referensi: [
-      "Shahih Al-Bukhari, Kitab Fadhail Al-Qur'an",
-      "Dokumentasi Lapangan Tim Wakaf Cicurug Mengaji",
+      "Tafsir Ibnu Katsir QS. Al-Isra': 23",
+      "Shahih Muslim, Kitab Al-Birr wash-Shilah wal-Adab (no. 2551)",
     ],
     faqs: [
       {
-        question: "Di mana lokasi lahan Pondok Tahfiz Cicurug Mengaji?",
+        question: "Bagaimana cara berbakti jika orang tua sudah meninggal dunia?",
         answer:
-          "Berlokasi di Kecamatan Cicurug, Kabupaten Sukabumi, Jawa Barat. Lokasi detail dan titik koordinat tersedia di halaman Wakaf.",
+          "Dengan rutin mendoakan ampunan dan rahmat untuk keduanya, melunasi utang atau nazar mereka jika ada, menunaikan wasiat yang syar'i, serta menyambung silaturahmi dengan sahabat dan kerabat mereka.",
       },
     ],
   },
@@ -261,42 +265,57 @@ export const ARTICLES: Article[] = [
     faqs: [],
   },
   {
-    slug: "hukum-bekerja-sambil-mendengarkan-murottal-al-quran",
-    title: "Bolehkah Mendengarkan Murottal Al-Qur'an Sambil Bekerja atau Coding?",
-    seoTitle: "Hukum Mendengarkan Murottal Al-Qur'an Sambil Bekerja",
+    slug: "hukum-shalat-tahiyatul-masjid-saat-khutbah-jumat",
+    title: "Hukum Shalat Tahiyatul Masjid Saat Imam Sedang Berkhutbah Jumat",
+    seoTitle: "Hukum Shalat Tahiyatul Masjid Ketika Khutbah Jumat Berlangsung",
     excerpt:
-      "Kebiasaan memutar murottal saat bekerja di kantor atau di jalan—apakah tetap berpahala atau justru termasuk kurang beradab terhadap Al-Qur'an?",
+      "Sering bingung ketika tiba di masjid saat khatib sudah naik mimbar: langsung duduk mendengarkan khutbah atau tetap shalat dua rakaat terlebih dahulu?",
     category: "Fiqih Harian",
     author: "Tim Redaksi Cicurug Mengaji",
     reviewer: "Ustadz Abu Khaira Sumarna B, S.H., M.A.",
     publishedAt: "29 November 2026",
-    readTimeMinutes: 3,
+    readTimeMinutes: 4,
     coverTone: "emerald",
     image: "/images/hero-courtyard.jpg",
     intisari: [
-      "Boleh memutar murottal saat bekerja selama pekerjaan tersebut tidak mengandung maksiat dan hati tidak mengabaikan kehormatan Al-Qur'an.",
-      "Perintah diam dan menyimak dalam QS. Al-A'raf: 204 berlaku lebih kuat saat berada di majelis bacaan Al-Qur'an atau shalat.",
-      "Jika pekerjaan menuntut konsentrasi penuh hingga sama sekali tidak menyimak, lebih utama mematikannya sementara dan menyimak di waktu senggang.",
+      "Berdasarkan hadis shahih, orang yang masuk masjid saat khatib sedang berkhutbah tetap disyariatkan mengerjakan shalat Tahiyatul Masjid dua rakaat secara ringkas.",
+      "Nabi ﷺ secara langsung memerintahkan seorang sahabat bernama Sulaik Al-Ghathafani untuk berdiri shalat dua rakaat meski khutbah sedang berlangsung.",
+      "Pelaksanaannya dilakukan dengan ringan (cukup membaca Al-Fatihah dan surat pendek) agar segera dapat menyimak khutbah Jumat.",
     ],
     sections: [
       {
-        heading: "Memahami Konteks Perintah Menyimak Al-Qur'an",
+        heading: "Perintah Langsung dari Nabi ﷺ Saat Khutbah Berlangsung",
         paragraphs: [
-          "Allah Ta'ala berfirman dalam Surah Al-A'raf ayat 204 agar kita mendengarkan dan diam ketika Al-Qur'an dibacakan. Para ulama menjelaskan bahwa ayat ini turun terkait bacaan Al-Qur'an dalam shalat dan khutbah, serta berlaku umum ketika seseorang memang berada dalam majelis tilawah.",
-          "Adapun memutar rekaman murottal sebagai pengingat hati saat menyetir, bekerja, atau mengerjakan tugas rutin, para ulama kontemporer seperti Syaikh Ibnu Baz dan Syaikh Ibnu Utsaimin membolehkannya selama tidak ada unsur meremehkan.",
+          "Sebagian jamaah ragu mengerjakan shalat Tahiyatul Masjid ketika khatib sudah berkhutbah karena khawatir menyelisihi perintah diam dan menyimak khutbah. Padahal terdapat dalil khusus dan tegas dari Rasulullah ﷺ mengenai keadaan ini.",
+          "Dalam sebuah riwayat shahih, ketika Sulaik Al-Ghathafani masuk masjid pada hari Jumat dan langsung duduk sementara Nabi ﷺ sedang berkhutbah, beliau ﷺ menegurnya dan memerintahkannya shalat:",
         ],
         dalil: {
-          arab: "وَإِذَا قُرِئَ الْقُرْآنُ فَاسْتَمِعُوا لَهُ وَأَنصِتُوا لَعَلَّكُمْ تُرْحَمُونَ",
+          arab: "إِذَا جَاءَ أَحَدُكُمْ يَوْمَ الْجُمُعَةِ وَالْإِمَامُ يَخْطُبُ فَلْيَرْكَعْ رَكْعَتَيْنِ وَلْيَتَجَوَّزْ فِيهِمَا",
           terjemah:
-            "Dan apabila dibacakan Al-Qur'an, maka dengarkanlah baik-baik, dan perhatikanlah dengan tenang agar kamu mendapat rahmat.",
-          sumber: "QS. Al-A'raf: 204",
+            "Apabila salah seorang di antara kalian datang pada hari Jumat dalam keadaan imam sedang berkhutbah, hendaklah ia shalat dua rakaat dan meringankannya.",
+          sumber: "HR. Muslim no. 875, dari Jabir bin Abdillah radhiyallahu 'anhu",
         },
+      },
+      {
+        heading: "Bagaimana Cara Meringankannya?",
+        paragraphs: [
+          "Yang dimaksud meringankan shalat bukan berarti tergesa-gesa tanpa thuma'ninah, melainkan memilih bacaan yang ringkas setelah Al-Fatihah dan tidak memanjangkan dzikir di dalam ruku' maupun sujud, sehingga setelah salam dapat langsung fokus menyimak isi khutbah Jumat.",
+        ],
       },
     ],
     kesimpulan:
-      "Boleh memutar murottal sambil bekerja dengan tetap menjaga adab; namun meluangkan waktu khusus untuk fokus menyimak dan membaca mushaf tetap jauh lebih utama.",
-    referensi: ["Tafsir Ibnu Katsir QS. Al-A'raf: 204", "Fatawa Nur 'ala Ad-Darb"],
-    faqs: [],
+      "Jika masuk masjid pada hari Jumat dan khatib sudah berkhutbah, tetap kerjakan shalat Tahiyatul Masjid dua rakaat dengan ringan sebelum duduk menyimak khutbah.",
+    referensi: [
+      "Shahih Muslim, Kitab Al-Jumu'ah (no. 875)",
+      "Shahih Al-Bukhari, Kitab Al-Jumu'ah (no. 930)",
+    ],
+    faqs: [
+      {
+        question: "Bagaimana jika masuk masjid saat adzan Jumat dikumandangkan?",
+        answer:
+          "Boleh langsung mengerjakan shalat Tahiyatul Masjid tanpa harus menunggu adzan selesai agar tidak tertinggal awal khutbah, atau menjawab adzan terlebih dahulu jika waktu masih lapang.",
+      },
+    ],
   },
 ];
 

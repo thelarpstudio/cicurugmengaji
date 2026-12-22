@@ -4,11 +4,9 @@ import Image from "next/image";
 import { useState } from "react";
 import {
   CheckCircle2,
-  Clock3,
-  Circle,
   LandPlot,
   Users,
-  ShieldCheck,
+  HeartHandshake,
 } from "lucide-react";
 import {
   WAKAF_PHASES,
@@ -31,8 +29,8 @@ export default function WakafPage() {
       {/* Header */}
       <header className="max-w-3xl">
         <span className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-bg-surface px-3.5 py-1 text-xs font-semibold text-accent-primary">
-          <ShieldCheck className="h-3.5 w-3.5" />
-          Transparansi Wakaf Cicurug Mengaji
+          <HeartHandshake className="h-3.5 w-3.5" />
+          Program Wakaf &amp; Amal Jariyah
         </span>
         <h1 className="mt-4 font-serif text-4xl leading-[1.1] text-text-primary sm:text-5xl">
           Membangun Pondok Tahfiz Al-Qur&apos;an di Atas Tanah{" "}
@@ -47,7 +45,7 @@ export default function WakafPage() {
       </header>
 
       {/* Atmospheric Land Visual */}
-      <div className="relative mt-8 aspect-[16/7] w-full overflow-hidden rounded-3xl border border-border-subtle bg-bg-surface">
+      <div className="relative mt-8 aspect-[4/3] w-full overflow-hidden rounded-3xl border border-border-subtle bg-bg-surface sm:aspect-[16/7]">
         <Image
           src="/images/wakaf-lahan.jpg"
           alt="Ilustrasi Lahan Wakaf 1.000 m² Pondok Tahfiz Cicurug"
@@ -149,39 +147,45 @@ export default function WakafPage() {
             Progres bertahap agar transparan dan terukur.
           </p>
 
-          <div className="mt-6 space-y-5">
+          <div className="mt-6 divide-y divide-border-subtle border-y border-border-subtle">
             {WAKAF_PHASES.map((phase) => (
               <div
                 key={phase.step}
-                className="flex items-start gap-3.5 rounded-2xl border border-border-subtle bg-bg-elevated p-4"
+                className="group flex items-start gap-5 py-5 transition-colors"
               >
-                {phase.status === "done" ? (
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-primary" />
-                ) : phase.status === "active" ? (
-                  <Clock3 className="mt-0.5 h-5 w-5 shrink-0 text-accent-secondary" />
-                ) : (
-                  <Circle className="mt-0.5 h-5 w-5 shrink-0 text-text-muted" />
-                )}
-                <div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[11px] font-semibold uppercase tracking-wider text-text-muted">
-                      Tahap {phase.step}
-                    </span>
-                    {phase.status === "done" && (
-                      <span className="rounded-full bg-accent-primary/15 px-2 py-0.5 text-[10px] font-semibold text-accent-primary">
+                <span
+                  className={`font-serif text-3xl leading-none tracking-tight sm:text-4xl ${
+                    phase.status === "done"
+                      ? "text-accent-primary"
+                      : phase.status === "active"
+                      ? "text-accent-secondary"
+                      : "text-text-muted/45"
+                  }`}
+                >
+                  0{phase.step}
+                </span>
+
+                <div className="flex-1">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="text-sm font-semibold text-text-primary sm:text-base">
+                      {phase.title}
+                    </p>
+                    {phase.status === "done" ? (
+                      <span className="rounded-full bg-accent-primary/12 px-2.5 py-0.5 text-[11px] font-semibold text-accent-primary">
                         Selesai
                       </span>
-                    )}
-                    {phase.status === "active" && (
-                      <span className="rounded-full bg-accent-secondary/20 px-2 py-0.5 text-[10px] font-semibold text-accent-secondary">
+                    ) : phase.status === "active" ? (
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-accent-secondary/15 px-2.5 py-0.5 text-[11px] font-semibold text-accent-secondary">
+                        <span className="h-1.5 w-1.5 rounded-full bg-accent-secondary animate-pulse-soft" />
                         Berjalan
+                      </span>
+                    ) : (
+                      <span className="text-[11px] font-medium text-text-muted">
+                        Berikutnya
                       </span>
                     )}
                   </div>
-                  <p className="mt-1 text-sm font-semibold text-text-primary">
-                    {phase.title}
-                  </p>
-                  <p className="mt-0.5 text-xs leading-relaxed text-text-secondary">
+                  <p className="mt-1 text-xs leading-relaxed text-text-secondary">
                     {phase.subtitle}
                   </p>
                 </div>

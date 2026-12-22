@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Amiri, Newsreader, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -26,14 +26,21 @@ const amiri = Amiri({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F8F6F1" },
+    { media: "(prefers-color-scheme: dark)", color: "#101211" },
+  ],
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://cicurugmengaji.id"),
   title: {
-    default: "Cicurug Mengaji — Media Dakwah Sunnah & Wakaf Pondok Tahfiz",
+    default: "Cicurug Mengaji — Media Dakwah Sunnah & Wakaf Umat",
     template: "%s | Cicurug Mengaji",
   },
   description:
-    "Media dakwah Ahlus Sunnah wal Jama'ah berlandaskan Al-Qur'an dan As-Sunnah, jadwal kajian rutin Cicurug Sukabumi, serta gerakan wakaf pembangunan Pondok Tahfiz Al-Qur'an di atas lahan 1.000 m².",
+    "Media dakwah Ahlus Sunnah wal Jama'ah berlandaskan Al-Qur'an dan As-Sunnah, jadwal kajian rutin Cicurug Sukabumi, serta gerakan wakaf untuk kemaslahatan umat.",
   keywords: [
     "Cicurug Mengaji",
     "Kajian Sunnah Cicurug",

@@ -19,9 +19,9 @@ export default function TentangPage() {
           Mengenal Cicurug Mengaji
         </h1>
         <p className="mt-4 text-base leading-relaxed text-text-secondary sm:text-lg">
-          Cicurug Mengaji adalah wadah dakwah Islam ilmiah dan gerakan sosial
-          pendidikan Al-Qur&apos;an yang berbasis di Kecamatan Cicurug,
-          Kabupaten Sukabumi, Jawa Barat.
+          Cicurug Mengaji adalah wadah dakwah Islam ilmiah dan kegiatan sosial
+          keumatan yang berbasis di Kecamatan Cicurug, Kabupaten Sukabumi,
+          Jawa Barat.
         </p>
       </header>
 
@@ -34,8 +34,8 @@ export default function TentangPage() {
           <p className="mt-2 text-sm leading-relaxed text-text-secondary">
             Seluruh kajian dan tulisan yang kami publikasikan merujuk kepada
             Al-Qur&apos;an dan As-Sunnah yang shahih sesuai pemahaman para
-            sahabat (Salafush Shalih), disampaikan dengan bahasa yang lembut,
-            ilmiah, dan membumi.
+            sahabat (Salafush Shalih), disampaikan secara runtut, santun, dan
+            mudah diamalkan dalam keseharian.
           </p>
         </div>
 
@@ -45,9 +45,9 @@ export default function TentangPage() {
             Mandiri &amp; Amanah untuk Umat
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-text-secondary">
-            Berawal dari majelis kecil di Cicurug, kini kami diamanahi lahan
-            wakaf seluas 1.000 m² untuk membangun Pondok Tahfiz Al-Qur&apos;an
-            dengan pengelolaan dana yang terbuka bagi seluruh muhsinin.
+            Berawal dari majelis ilmu kecil di Cicurug, kini kami terus
+            bertumbuh mengelola berbagai program dakwah, pembinaan umat,
+            dan amanah wakaf secara terbuka bagi seluruh muhsinin.
           </p>
         </div>
       </div>
@@ -71,7 +71,7 @@ export default function TentangPage() {
             href="/wakaf"
             className="inline-flex items-center gap-2 rounded-full bg-accent-primary px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-accent-primary-hover"
           >
-            Lihat Progres Pondok 1.000 m²
+            Lihat Program Wakaf
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
           <Link
